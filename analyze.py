@@ -85,7 +85,7 @@ def main() -> None:
     fig, ax = plt.subplots(figsize=(9, 5))
     ax.bar([i - width / 2 for i in x], base_vals, width, label="Baseline", color="#9aa5b1")
     ax.bar([i + width / 2 for i in x], ens_vals, width, label="Argus ensemble", color="#3b6ee5")
-    ax.set_ylim(0, 1.0)
+    ax.set_ylim(0, 1.15)  # headroom so 100% label doesn't collide with title
     ax.set_ylabel("Detection rate at 1% FPR")
     ax.set_title("Argus — detection rate by category (Llama 4 Scout 17B, 1% FPR)")
     ax.set_xticks(list(x))

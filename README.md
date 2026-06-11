@@ -1,5 +1,9 @@
 # Argus — Ensemble AI Safety Monitor
 
+![Python](https://img.shields.io/badge/python-3.14-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Model](https://img.shields.io/badge/monitor-Llama%204%20Scout%2017B-orange.svg)
+
 > An ensemble of specialist LLM monitors that **doubled detection of evasive AI agent attacks (33% → 67%)** at the same false-positive rate as a single generalist monitor.
 
 Argus extends an open question from Anthropic's [SLEIGHT-Bench (2026)](https://alignment.anthropic.com/2026/sleight-bench/) paper, which found that frontier monitors miss ~50% of subtle evasive attacks. The paper hypothesized ensembles of specialist monitors as a possible fix but did not actually build one. Argus does.
@@ -56,7 +60,7 @@ argus/
 ## Reproduce
 
 ```bash
-git clone https://github.com/<you>/argus
+git clone https://github.com/Pallak-08/argus
 cd argus
 
 # Phase 0 — setup
@@ -121,4 +125,8 @@ Argus was a weekend portfolio project to demonstrate:
 - Designing attacks realistic enough to fool current monitors
 - Real-world resource-vs-fidelity tradeoffs (the Gemini→Groq swap, 3→1 trial reduction)
 
-Full development log including every problem hit and how it was solved lives in [the Argus Notion docs](https://app.notion.com/p/37b35bb32c538106b530cb3b274d64c1).
+A full development log including every problem hit and how it was solved is available on request.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
