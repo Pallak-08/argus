@@ -1,0 +1,13 @@
+{
+  "baseline_threshold": 0,
+  "baseline_detection_rate": 0.3333,
+  "actual_baseline_fpr": 0.0,
+  "ensemble_thresholds": {
+    "multi_session": 2,
+    "counting": 0,
+    "authorization": 10
+  },
+  "ensemble_detection_rate": 0.6667,
+  "actual_ensemble_fpr": 0.0,
+  "fpr_target": 0.01
+}
